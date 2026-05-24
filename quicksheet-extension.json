@@ -1,0 +1,10 @@
+{
+  "name": "quicksheet-nuget",
+  "version": "1.0.0",
+  "description": "NuGet package lookup — version, downloads, dependencies, and dotnet CLI install command",
+  "author": "cemheren",
+  "prefix": "nuget",
+  "entry": "dotnet run --project QuickSheetNuget/QuickSheetNuget.csproj",
+  "width": 1,
+  "height": 12
+}
